@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JACs Travel Blog 🛫 | California</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <h1>JACs Travel Blog 🛬</h1>
+        <span>California • New York • Paris • Japan • Malta</span>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="california.html">California</a>
+        <a href="newyork.html">New York</a>
+        <a href="paris.html">Paris</a>
+        <a href="japan.html">Japan</a>
+        <a href="malta.html">Malta</a>
+        <button class="btn" id="themeBtn" type="button">Toggle Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+        <h2>California Dreamin'</h2>
+        <p>🌴 Welcome to my page - enjoy the chill vibes!</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Highlights</h2>
+        <p>
+          I recently finished an amazing trip to California, characterized by big city events and outdoor art. With the lively Rose Parade and LA Marathon, along with immersive visits to LACMA and The Getty, the trip combined vibrant energy, creativity, and stunning scenery, creating a balance of sophistication and ease.
+        </p>
+
+        <div class="muted">
+          <span id="tripTag">My vbibe:</span> Cinematic, Artistic, Active, Scenic
+        </div>
+
+        <ul>
+          <li><strong>City Events:</strong> Large-scale celebrations like the Rose Parade and LA Marathon that feel cinematic and communal.</li>
+          <li><strong>Art & Architecture:</strong> Immersive museum experiences at LACMA and The Getty, where art meets open space.</li>
+          <li><strong>Movement & Energy:</strong> A city that encourages staying active without ever feeling rushed.</li>
+          <li><strong>Scenic Atmosphere:</strong> Everyday moments elevated by light, landscape, and iconic backdrops.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Photo Gallery</h2>
+        <div class="gallery">
+          <figure>
+            <img data-modal="img" data-caption="A fish-themed float from the Rose Bowl Parade, known for its detailed floral designs."
+              src="images/california-1.jpeg" alt="Fish-themed float at the Rose Bowl Parade" />
+          </figure>
+
+          <figure>
+            <img data-modal="img" data-caption="The starting line of the Los Angeles Marathon, capturing the energy of race day."
+              src="images/california-2.jpeg" alt="Starting line of the LA Marathon" />
+          </figure>
+          <figure>
+            <img data-modal="img" data-caption="Outdoor sculpture at LACMA, blending contemporary art with open public space."
+              src="images/california-3.jpeg" alt="Shooting arrow guy at the LA County Museum of Art" />
+          </figure>
+          
+          <figure>
+            <img data-modal="img" data-caption="View of the gardens at The Getty, combining art, architecture, and landscape."
+              src="images/california-4.jpeg" alt="The Getty gardens" />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="img-modal" id="imgModal" aria-hidden="true">
+    <div class="img-modal-box">
+      <button class="btn" data-close="true" type="button">☠️ Close ☠️</button>
+      <img id="imgModalPhoto" src="" alt="" />
+      <p class="muted" id="imgModalCaption"></p>
+    </div>
+  </div>
+ 
+    <footer class="site-footer">
+    <div class="footer-inner">
+      <small>© 2025 JACs Travel Blog • All rights reserved </small>
+      <div style="display: flex; gap: 10px; align-items: center;">
+        <button class="btn" id="toTop" type="button">Back to Top ↑</button>
+        <small class="muted">Contact: JAC@.ABCcom</small>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

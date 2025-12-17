@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JACs Travel Blog 🛫 | Malta</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <h1>JACs Travel Blog 🛬</h1>
+        <span>California • New York • Paris • Japan • Malta</span>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="california.html">California</a>
+        <a href="newyork.html">New York</a>
+        <a href="paris.html">Paris</a>
+        <a href="japan.html">Japan</a>
+        <a href="malta.html">Malta</a>
+        <button class="btn" id="themeBtn" type="button">Toggle Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+        <h2>Honey & Triangles</h2>
+        <p>🇲🇹 Merħba fil-paġna tiegħi!</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Highlights</h2>
+        <p>
+           Malta moved at a gentle, sun-kissed pace that allowed for easy soaking in of the surroundings. Visiting Fort Manoel and the Basilica of Our Lady revealed the island’s rich historical layers, while time in St. Julian’s and along Via degli Ombrellini exhibited its laid-back coastal appeal and friendly vibe.
+        </p>
+
+        <div class="muted">
+          <span id="tripTag">My vbibe:</span> Unhurried, Historic, Coastal, Warm
+        </div>
+
+        <ul>
+          <li><strong>Historic Fortifications:</strong> Fort Manoel reflecting Malta’s layered military and cultural past.</li>
+          <li><strong>Coastal Life:</strong> St. Julian’s offering a relaxed rhythm shaped by the sea.</li>
+          <li><strong>Religious Heritage:</strong> The Basilica of Our Lady highlighting the island’s deep spiritual roots.</li>
+          <li><strong>Street Character:</strong> Via degli Ombrellini adding warmth, color, and everyday charm.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Photo Gallery</h2>
+        <div class="gallery">
+          <figure>
+            <img data-modal="img" data-caption="Fort Manoel seen across the water, reflecting Malta’s layered history"
+              src="images/malta-1.jpeg" alt="Fort Manoel at sea." />
+          </figure>
+
+          <figure>
+            <img data-modal="img" data-caption="Sunrise in St. Julian’s, capturing the calm start of a coastal day."
+              src="images/malta-2.jpeg" alt="Sunrise over St. Julian’s waterfront" />
+          </figure>
+          <figure>
+            <img data-modal="img" data-caption="Basilica of Our Lady glowing softly, highlighting Malta’s spiritual heritage."
+              src="images/malta-3.jpeg" alt="Basilica of Our Lady in Malta" />
+          </figure>
+          
+          <figure>
+            <img data-modal="img" data-caption="Via degli Ombrellini under clear skies, adding color and charm to the street."
+              src="images/malta-4.jpeg" alt="Via degli Ombrellini not quite in Malta...shhh" />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="img-modal" id="imgModal" aria-hidden="true">
+    <div class="img-modal-box">
+      <button class="btn" data-close="true" type="button">☠️ Close ☠️</button>
+      <img id="imgModalPhoto" src="" alt="" />
+      <p class="muted" id="imgModalCaption"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <small>© 2025 JACs Travel Blog • All rights reserved </small>
+      <div style="display: flex; gap: 10px; align-items: center;">
+        <button class="btn" id="toTop" type="button">Back to Top ↑</button>
+        <small class="muted">Contact: JAC@.ABCcom</small>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

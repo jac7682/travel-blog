@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JACs Travel Blog 🛫 | New York</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <h1>JACs Travel Blog 🛬 </h1>
+        <span>California • New York • Paris • Japan • Malta</span>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="california.html">California</a>
+        <a href="newyork.html">New York</a>
+        <a href="paris.html">Paris</a>
+        <a href="japan.html">Japan</a>
+        <a href="malta.html">Malta</a>
+        <button class="btn" id="themeBtn" type="button">Toggle Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+        <h2>Empire State of Mind</h2>
+        <p>🗽 Welcome to my page - you made it!</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Highlights</h2>
+        <p>
+          New York offered precisely what you anticipate, continuous energy infused with significance. Moving through Central Park and pausing under landmarks such as the Wall Street Bull and The Vessel, each encounter seemed intentional. The city’s rapid tempo and daring character heightened every experience, making it vibrant and unmistakably New York.
+        </p>
+
+        <div class="muted">
+          <span id="tripTag">My vbibe:</span> Dynamic, Symbolic, Fast-paced, Expressive
+        </div>
+
+        <ul>
+          <li><strong>Urban Landmarks:</strong>Iconic symbols like the Wall Street Bull and The Vessel that define the city’s identity.</li>
+          <li><strong>Green Spaces:</strong> Central Park as a rare pause in the middle of constant motion.</li>
+          <li><strong>Fast-Paced Culture:</strong>A city that moves with purpose, energy, and unmistakable momentum.</li>
+          <li><strong>Bold Expression:</strong> Interactive attractions like Madame Tussauds that celebrate individuality and personality.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Photo Gallery</h2>
+        <div class="gallery">
+          <figure>
+            <img data-modal="img" data-caption="Alice in Wonderland sculpture in Central Park, a playful landmark within the city."
+              src="images/newyork-1.jpeg" alt="Tea-time with Alice in the park" />
+          </figure>
+
+          <figure>
+            <img data-modal="img" data-caption="he Wall Street Bull at dawn, symbolizing strength and financial optimism."
+              src="images/newyork-2.jpeg" alt="Bull at Daybreak" />
+          </figure>
+          <figure>
+            <img data-modal="img" data-caption="The Vessel at Hudson Yards, a modern architectural landmark."
+              src="images/newyork-3.jpeg" alt="The Vessel structure during my B-day visit" />
+          </figure>
+          
+          <figure>
+            <img data-modal="img" data-caption="Stan Lee wax figure at Madame Tussauds, celebrating pop culture and creativity."
+              src="images/newyork-4.jpeg" alt="Stan Lee still kick'n on wax" />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="img-modal" id="imgModal" aria-hidden="true">
+    <div class="img-modal-box">
+      <button class="btn" data-close="true" type="button">☠️ Close ☠️</button>
+      <img id="imgModalPhoto" src="" alt="" />
+      <p class="muted" id="imgModalCaption"></p>
+    </div>
+  </div>
+
+    <footer class="site-footer">
+    <div class="footer-inner">
+      <small>© 2025 JACs Travel Blog • All rights reserved </small>
+      <div style="display: flex; gap: 10px; align-items: center;">
+        <button class="btn" id="toTop" type="button">Back to Top ↑</button>
+        <small class="muted">Contact: JAC@.ABCcom</small>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

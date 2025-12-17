@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JACs Travel Blog 🛫 | Paris</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <h1>JACs Travel Blog 🛬</h1>
+        <span>California • New York • Paris • Japan • Malta</span>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="california.html">California</a>
+        <a href="newyork.html">New York</a>
+        <a href="paris.html">Paris</a>
+        <a href="japan.html">Japan</a>
+        <a href="malta.html">Malta</a>
+        <button class="btn" id="themeBtn" type="button">Toggle Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+        <h2>Respire Moi</h2>
+        <p>🇫🇷 Bienvenue sur ma page!</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Highlights </h2>
+        <p>
+         Paris exuded a timeless quality from the moment I arrived. Famous sights such as the Eiffel Tower and Arc de Triomphe anchored my visit, while visits to the Louvre and Moulin Rouge showed how profoundly art and history are part of daily life. The city moved gracefully and without rush, making each moment seem meaningful.
+        </p>
+
+        <div class="muted">
+          <span id="tripTag">My vbibe:</span> Romantic, Cultured, Timeless, Elegant
+        </div>
+
+        <ul>
+          <li><strong>Iconic Views:</strong> Timeless landmarks like the Eiffel Tower and Arc de Triomphe anchoring the city’s skyline.</li>
+          <li><strong>Art & History :</strong> World-class collections at The Louvre that make culture feel woven into daily life.</li>
+          <li><strong>Atmosphete:</strong> Romantic streets and cafés where the mood is just as memorable as the sights.</li>
+          <li><strong>Evening Culture:</strong> Experiences like the Moulin Rouge that blend performance, history, and elegance.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Photo Gallery</h2>
+        <div class="gallery">
+          <figure>
+            <img data-modal="img" data-caption="The Eiffel Tower illuminated at night, a timeless symbol of Paris."
+              src="images/paris-1.jpeg" alt="Eiffel Tower lit up at night in Paris" />
+          </figure>
+
+          <figure>
+            <img data-modal="img" data-caption="The iconic entrance of the Moulin Rouge, known for its historic cabaret performances."
+              src="images/paris-2.jpg" alt="Moulin Rouge entrance illuminated at night in Paris" />
+          </figure>
+          <figure>
+            <img data-modal="img" data-caption="Traffic circling the Arc de Triomphe, capturing Parisian movement and scale."
+              src="images/paris-3.jpeg" alt="Traffic flowing around the Arc de Triomphe in Paris" />
+          </figure>
+          
+          <figure>
+            <img data-modal="img" data-caption="The Mona Lisa on display at the Louvre, one of the world’s most famous works of art."
+              src="images/paris-4.jpeg" alt="Mona Lisa painting displayed at the Louvre Museum" />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="img-modal" id="imgModal" aria-hidden="true">
+    <div class="img-modal-box">
+      <button class="btn" data-close="true" type="button">☠️ Close ☠️</button>
+      <img id="imgModalPhoto" src="" alt="" />
+      <p class="muted" id="imgModalCaption"></p>
+    </div>
+  </div>
+
+    <footer class="site-footer">
+    <div class="footer-inner">
+      <small>© 2025 JACs Travel Blog • All rights reserved </small>
+      <div style="display: flex; gap: 10px; align-items: center;">
+        <button class="btn" id="toTop" type="button">Back to Top ↑</button>
+        <small class="muted">Contact: JAC@.ABCcom</small>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
